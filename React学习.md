@@ -3,8 +3,8 @@
 ## 概念
 
 #### React理解
-[React](http://facebook.github.io/react/)用javascript书写HTML上的逻辑，主要用于view的实现
-
+React用javascript书写HTML上的逻辑，主要用于view的实现  
+可阅读[官方网站](http://facebook.github.io/react/)或者参考一些[中文教程](http://blog.csdn.net/rsspub/article/details/9003820)了解更多内容。 
 #### React 元素(element)
 React元素是用于呈现HTML结构的JavaScript对象。它们不会存在于浏览器中，只是用于描述浏览器中的元素，比如h1, div 或者 section等等
 
