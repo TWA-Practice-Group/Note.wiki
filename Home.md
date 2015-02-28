@@ -1,1 +1,3 @@
-Welcome to the Note wiki!
+# 学习笔记
+
+[[React学习]]
